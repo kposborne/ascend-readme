@@ -91,3 +91,4 @@
 - getwriteconnectorpartitions
 - updatewriteconnectorpausedstate
 - resetwriteconnectorerrors
+- getwriteconnectorstate
