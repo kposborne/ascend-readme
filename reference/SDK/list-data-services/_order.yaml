@@ -12,3 +12,4 @@
 - get_spark_cluster_pool
 - get_spark_cluster_pool_status
 - list_container_images
+- list_site_connections
