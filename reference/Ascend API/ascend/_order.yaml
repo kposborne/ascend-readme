@@ -131,3 +131,4 @@
 - updatetransformpausedstate
 - gettransformqualitytestresults
 - gettransformrecords
+- resettransformerrors
