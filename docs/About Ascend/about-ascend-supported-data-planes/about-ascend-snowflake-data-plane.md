@@ -12,11 +12,11 @@ next:
 ---
 This is the recommended setup in Snowflake to support a Snowflake data plane:
 
-- A new warehouse
-- A role for Ascend
-- Specific authorizations within that warehouse
-- Rights to create databases in the Snowflake account
-- A user account specific to Ascend
+* A new warehouse
+* A role for Ascend
+* Specific authorizations within that warehouse
+* Rights to create databases in the Snowflake account
+* A user account specific to Ascend
 
 Once these are completed, you can connect to your Snowflake Data Plane within Ascend.
 
