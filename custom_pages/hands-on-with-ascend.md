@@ -19,109 +19,30 @@ Checkout [read and ingest](#read-and-ingest) and [transform](#transform) section
 
 These recipes will build components for ingesting data using Ascend.
 
-[block:tutorial-tile]
-{
-  "backgroundColor": "#37b6b8",
-  "emoji": "",
-  "id": "63e167b4c09f0400266568ff",
-  "link": "https://developer.ascend.io/v1.2/recipes/python-whole-file-ingestion",
-  "slug": "python-whole-file-ingestion",
-  "title": "Python Whole File Ingestion"
-}
-[/block]
+<TutorialTile backgroundColor="#37b6b8" id="63e167b4c09f0400266568ff" link="https://developer.ascend.io/v1.2/recipes/python-whole-file-ingestion" slug="python-whole-file-ingestion" title="Python Whole File Ingestion" />
 
-
-> 📘 
-> 
+> 📘
+>
 > These are more advanced topics.
 
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63e3dd4809f54b0e6d8018ce",
-  "link": "https://developer.ascend.io/v1.2/recipes/ingest-shapefile-aws",
-  "slug": "ingest-shapefile-aws",
-  "title": "Ingest Shapefile (AWS)"
-}
-[/block]
+<TutorialTile backgroundColor="#018FF4" id="63e3dd4809f54b0e6d8018ce" link="https://developer.ascend.io/v1.2/recipes/ingest-shapefile-aws" slug="ingest-shapefile-aws" title="Ingest Shapefile (AWS)" />
 
-
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63e580161f0f6d00406affe5",
-  "link": "https://developer.ascend.io/v1.2/recipes/advanced-excel-ingestion-with-python",
-  "slug": "advanced-excel-ingestion-with-python",
-  "title": "Advanced Excel Ingestion with Python"
-}
-[/block]
-
+<TutorialTile backgroundColor="#018FF4" id="63e580161f0f6d00406affe5" link="https://developer.ascend.io/v1.2/recipes/advanced-excel-ingestion-with-python" slug="advanced-excel-ingestion-with-python" title="Advanced Excel Ingestion with Python" />
 
 # Transform
 
 These recipes help you add value to your data with transformations using Ascend.
 
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63e682af3eecbd000aec0fd9",
-  "link": "https://developer.ascend.io/v1.2/recipes/basic-python-transformation",
-  "slug": "basic-python-transformation",
-  "title": "Basic Python Transformation"
-}
-[/block]
+<TutorialTile backgroundColor="#018FF4" id="63e682af3eecbd000aec0fd9" link="https://developer.ascend.io/v1.2/recipes/basic-python-transformation" slug="basic-python-transformation" title="Basic Python Transformation" />
 
+<TutorialTile backgroundColor="#018FF4" id="63e6a4740bbbb40b80e779f2" link="https://developer.ascend.io/v1.2/recipes/aggregate-with-pyspark" slug="aggregate-with-pyspark" title="Aggregate with PySpark" />
 
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63e6a4740bbbb40b80e779f2",
-  "link": "https://developer.ascend.io/v1.2/recipes/aggregate-with-pyspark",
-  "slug": "aggregate-with-pyspark",
-  "title": "Aggregate with PySpark"
-}
-[/block]
-
-
-> 📘 
-> 
+> 📘
+>
 > These are more advanced topics.
 
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63ebff542c368104b119b474",
-  "link": "https://developer.ascend.io/v1.2/recipes/use-ascend-sdk-to-count-data-services",
-  "slug": "use-ascend-sdk-to-count-data-services",
-  "title": "Use Ascend SDK to count Data Services"
-}
-[/block]
+<TutorialTile backgroundColor="#018FF4" id="63ebff542c368104b119b474" link="https://developer.ascend.io/v1.2/recipes/use-ascend-sdk-to-count-data-services" slug="use-ascend-sdk-to-count-data-services" title="Use Ascend SDK to count Data Services" />
 
+<TutorialTile backgroundColor="#018FF4" id="63e6a0b2a8f06a01d775c1b7" link="https://developer.ascend.io/v1.2/recipes/flatten-json-with-pyspark" slug="flatten-json-with-pyspark" title="Flatten json with PySpark" />
 
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63e6a0b2a8f06a01d775c1b7",
-  "link": "https://developer.ascend.io/v1.2/recipes/flatten-json-with-pyspark",
-  "slug": "flatten-json-with-pyspark",
-  "title": "Flatten json with PySpark"
-}
-[/block]
-
-
-[block:tutorial-tile]
-{
-  "backgroundColor": "#018FF4",
-  "emoji": "",
-  "id": "63ea4469ad016c0037c7a42d",
-  "link": "https://developer.ascend.io/v1.2/recipes/sentiment-analysis",
-  "slug": "sentiment-analysis",
-  "title": "Sentiment Analysis"
-}
-[/block]
+<TutorialTile backgroundColor="#018FF4" id="63ea4469ad016c0037c7a42d" link="https://developer.ascend.io/v1.2/recipes/sentiment-analysis" slug="sentiment-analysis" title="Sentiment Analysis" />
