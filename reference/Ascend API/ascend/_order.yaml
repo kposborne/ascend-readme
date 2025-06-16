@@ -20,3 +20,4 @@
 - deletesparkclusterpool
 - updatesparkclusterpool
 - getlogs
+- downloadlogs
