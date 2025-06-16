@@ -11,3 +11,4 @@
 - list_data_service_roles
 - list_data_services
 - update_data_service
+- update_data_service_credentials
