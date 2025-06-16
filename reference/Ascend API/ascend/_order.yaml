@@ -107,3 +107,4 @@
 - refreshreadconnector
 - resetreadconnectorerrors
 - getreadconnectorschema
+- getreadconnectorstate
