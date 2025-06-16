@@ -7,3 +7,4 @@
 - delete_spark_cluster_pool
 - get_ascend_version
 - get_container_image
+- get_env_config
