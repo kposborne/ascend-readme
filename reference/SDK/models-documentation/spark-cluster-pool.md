@@ -30,7 +30,7 @@ Spark cluster pools response.
 | request_uri   | string                                                                             |                                              | False    |
 | response_code | integer                                                                            | http response code.                          | False    |
 | success       | boolean                                                                            | success defined by a 2xx http response code. | False    |
-| data          | List\<[SparkClusterPool](#ascendprotosenvironmentenvironment_pb2sparkclusterpool)> | list of Spark cluster pools.                 | False    |
+| data          | List&lt;[SparkClusterPool](#ascendprotosenvironmentenvironment_pb2sparkclusterpool)&gt; | list of Spark cluster pools.                 | False    |
 
 ## ascend.protos.api.api_pb2.SparkClusterPoolStatusResponse
 
