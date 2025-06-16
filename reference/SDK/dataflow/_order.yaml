@@ -6,3 +6,4 @@
 - list_dataflows
 - reset_dataflow_errors
 - update_dataflow
+- update_dataflow_data_plane_config
