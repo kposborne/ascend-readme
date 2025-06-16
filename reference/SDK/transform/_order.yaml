@@ -4,3 +4,4 @@
 - get_transform_errors
 - get_transform_quality_test_results
 - get_transform_records
+- get_transform_schema
