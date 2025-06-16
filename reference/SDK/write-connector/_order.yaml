@@ -7,3 +7,4 @@
 - get_write_connector_partitions
 - get_write_connector_state
 - get_write_connector_statistics
+- get_write_connector_warnings
