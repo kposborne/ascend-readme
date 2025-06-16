@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 update data share connector in dataflow
 
@@ -18,9 +18,9 @@ Returns: [DataShareConnectorResponse](#ascendprotosapiapi_pb2datashareconnectorr
 
 #### Parameters
 
-| Name                    | Type                                                            | Description                                         | Required |
-| ----------------------- | --------------------------------------------------------------- | --------------------------------------------------- | -------- |
-| data_service_id         | string                                                          | Data service id.                                    | True     |
-| dataflow_id             | string                                                          | Dataflow id.                                        | True     |
-| data_share_connector_id | string                                                          | The unique identifier of this data share connector. | True     |
-| body                    | [DataShareConnector](#ascendprotosapiapi_pb2datashareconnector) | Data share connector details.                       | True     |
+| Name                       | Type                                                            | Description                                         | Required |
+| -------------------------- | --------------------------------------------------------------- | --------------------------------------------------- | -------- |
+| data\_service\_id          | string                                                          | Data service id.                                    | True     |
+| dataflow\_id               | string                                                          | Dataflow id.                                        | True     |
+| data\_share\_connector\_id | string                                                          | The unique identifier of this data share connector. | True     |
+| body                       | [DataShareConnector](#ascendprotosapiapi_pb2datashareconnector) | Data share connector details.                       | True     |
