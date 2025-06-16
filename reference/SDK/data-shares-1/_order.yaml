@@ -20,3 +20,4 @@
 - list_data_shares
 - update_data_share
 - update_data_share_connector
+- update_data_share_connector_paused_state
