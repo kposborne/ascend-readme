@@ -14,3 +14,4 @@
 - list_container_images
 - list_site_connections
 - list_site_credentials
+- list_spark_cluster_pools
