@@ -96,3 +96,4 @@
 - getwriteconnectorwarnings
 - updatewriteconnector
 - listreadconnectors
+- createreadconnector
