@@ -5,3 +5,4 @@
 - download_logs
 - get_component_group
 - get_logs
+- list_component_groups
