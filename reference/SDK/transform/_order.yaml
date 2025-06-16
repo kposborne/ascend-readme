@@ -10,3 +10,4 @@
 - get_transform_warnings
 - list_transforms
 - reset_transform_errors
+- update_transform
