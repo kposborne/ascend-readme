@@ -14,7 +14,7 @@ next:
 
 | Method                   | HTTP Request                                   |
 | :----------------------- | :--------------------------------------------- |
-| `delete_site_connection` | **DELETE** /api/v1/connections/{connection_id} |
+| `delete_site_connection` | **DELETE** /api/v1/connections/`{connection_id}` |
 
 ## Parameters
 
