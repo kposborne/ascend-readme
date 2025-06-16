@@ -29,16 +29,16 @@ Read Components function by being configured to connect to specific data sources
 
 Ascend supports a diverse array of Read Components to integrate with different data sources. This includes components for:
 
-- **Cloud Storage Services & File Sources**: Including AWS S3 and Google Cloud Storage, for file-based data.
-- **Warehouses**: Such as Snowflake, Redshift, and BigQuery for cloud-based data warehousing.
-- **Databases**: Such as MySQL, PostgreSQL for relational data.
-- **APIs and Web Services**: For data ingestion from external services.
+* **Cloud Storage Services & File Sources**: Including AWS S3 and Google Cloud Storage, for file-based data.
+* **Warehouses**: Such as Snowflake, Redshift, and BigQuery for cloud-based data warehousing.
+* **Databases**: Such as MySQL, PostgreSQL for relational data.
+* **APIs and Web Services**: For data ingestion from external services.
 
 ## Best Practices for Using Read Components
 
-- **Balancing Performance and Resource Utilization**: It's crucial to find the right balance between data ingestion performance and the resources it consumes. This may involve adjusting the size and frequency of data pulls.
-- **Continuous Monitoring**: Regularly monitor Read Component performance and the health of data pipelines to ensure seamless data ingestion.
-- **Security and Access Control**: Ensure that connections used by Read Components are securely configured to prevent unauthorized access to sensitive data sources.
+* **Balancing Performance and Resource Utilization**: It's crucial to find the right balance between data ingestion performance and the resources it consumes. This may involve adjusting the size and frequency of data pulls.
+* **Continuous Monitoring**: Regularly monitor Read Component performance and the health of data pipelines to ensure seamless data ingestion.
+* **Security and Access Control**: Ensure that connections used by Read Components are securely configured to prevent unauthorized access to sensitive data sources.
 
 ## Conclusion
 
