@@ -16,3 +16,4 @@
 - get_data_share_schema
 - get_data_share_state
 - get_data_share_statistics
+- list_data_share_connectors
