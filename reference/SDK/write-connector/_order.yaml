@@ -9,3 +9,4 @@
 - get_write_connector_statistics
 - get_write_connector_warnings
 - list_write_connectors
+- reset_write_connector_errors
