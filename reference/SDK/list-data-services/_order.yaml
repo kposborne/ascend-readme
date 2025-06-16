@@ -17,3 +17,4 @@
 - list_spark_cluster_pools
 - update_container_image
 - update_site_connection
+- update_site_credentials
