@@ -1,2 +1,3 @@
 - read-ascend-data-to-a-pandas-dataframe
 - read-ascend-data-to-a-spark-dataframe
+- query-ascend-data-from-python-via-jdbc
