@@ -31,3 +31,4 @@
 - listconnections
 - createconnection
 - updateconnection
+- getconnection
