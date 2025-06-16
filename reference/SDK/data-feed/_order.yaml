@@ -5,3 +5,4 @@
 - get_data_feed
 - get_data_feed_connector
 - get_data_feed_connector_partitions
+- get_data_feed_connector_records
