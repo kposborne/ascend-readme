@@ -18,3 +18,4 @@
 - get_data_feed_subscribers
 - list_data_feed_connectors
 - list_data_feeds
+- update_data_feed
