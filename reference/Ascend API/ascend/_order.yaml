@@ -98,3 +98,4 @@
 - listreadconnectors
 - createreadconnector
 - getreadconnector
+- deletereadconnector
