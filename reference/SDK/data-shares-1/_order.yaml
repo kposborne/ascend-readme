@@ -15,3 +15,4 @@
 - get_data_share_records
 - get_data_share_schema
 - get_data_share_state
+- get_data_share_statistics
