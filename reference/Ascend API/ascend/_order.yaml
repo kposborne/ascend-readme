@@ -44,3 +44,4 @@
 - deletedataflow
 - listdataflowcomponents
 - getdataflowdataplaneconfig
+- updatedataflowdataplaneconfig
