@@ -127,3 +127,4 @@
 - gettransform
 - deletetransform
 - gettransformerrors
+- gettransformpartitions
