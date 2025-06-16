@@ -72,3 +72,4 @@
 - getdatashareconnectorschema
 - getdatasharefordatashareconnector
 - getdatashareconnectorstate
+- getdatashareconnectorstatistics
