@@ -2,3 +2,4 @@
 - create_data_share_connector
 - delete_data_share
 - delete_data_share_connector
+- get_data_share
