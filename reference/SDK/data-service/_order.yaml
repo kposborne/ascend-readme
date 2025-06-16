@@ -5,3 +5,4 @@
 - get_data_service
 - get_data_service_data_plane_config
 - get_data_service_runtime_environment
+- list_data_service_components
