@@ -11,3 +11,4 @@
 - list_transforms
 - reset_transform_errors
 - update_transform
+- update_transform_paused_state
