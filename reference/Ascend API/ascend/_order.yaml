@@ -12,3 +12,4 @@
 - getcontainerimage
 - deletecontainerimage
 - updatecontainerimage
+- getenvconfig
