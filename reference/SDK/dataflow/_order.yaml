@@ -1,3 +1,4 @@
 - create_dataflow
 - delete_dataflow
 - get_dataflow
+- get_dataflow_data_plane_config
