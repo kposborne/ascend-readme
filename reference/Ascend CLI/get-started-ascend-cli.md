@@ -48,15 +48,15 @@ ascend_secret_access_key=your_secret_key_for_impact
 ```
 
 > 🚧 Credential File Format
-> 
+>
 > Ensure that your credentials file is saved with a UTF-8 encoding! Some text editors, such as Notepad.exe on Windows, may save files in an incompatible encoding.
 
 The CLI will automatically load the key and secret key that matches the hostname for the environment you are working with. Keep your secrets file safe!
 
 > 📘 Authenticating CI/CD Platforms
-> 
+>
 > For CI/CD platforms like jenkins, github, .circleci, and others, the best practice is to create environment variables from the secret store. The CLI will prioritize these values over any other authentication materials source.
-> 
+>
 > ```sh Shell
 > export ASCEND_ACCESS_KEY_ID=access_key_value
 > export ASCEND_SECRET_ACCESS_KEY=secret_key_value
@@ -107,9 +107,9 @@ See `ascend --help` for all of the formatting options
 
 Scripting with the Ascend CLI is simple and easy.
 
-- Output from all commands comes back through `stdout`.
-- Log messages and/or error messages will return via `stderr`.
-- The CLI will return `0` for successful commands.
+* Output from all commands comes back through `stdout`.
+* Log messages and/or error messages will return via `stderr`.
+* The CLI will return `0` for successful commands.
 
 The default output is `json` which makes scripting easy.
 
@@ -125,7 +125,7 @@ Here are some examples of how to use `jq` with the CLI. Your shell will allow yo
 ascend list data-services | jq -r '.[].id'
 ```
 
-### Delete data services with name starting with _sandbox_
+### Delete data services with name starting with *sandbox*
 
 ```sh
 while read s; do
