@@ -10,3 +10,4 @@
 - listcontainerimages
 - createcontainerimage
 - getcontainerimage
+- deletecontainerimage
