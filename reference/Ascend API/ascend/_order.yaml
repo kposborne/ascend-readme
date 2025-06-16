@@ -67,3 +67,4 @@
 - getdatashareconnector
 - deletedatashareconnector
 - getdatashareconnectorpartitions
+- updatedatashareconnectorpausedstate
