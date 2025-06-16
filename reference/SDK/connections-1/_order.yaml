@@ -1,3 +1,4 @@
 - delete_connection
 - get_connection
 - get_connection_type
+- list_connections
