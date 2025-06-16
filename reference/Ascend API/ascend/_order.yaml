@@ -108,3 +108,4 @@
 - resetreadconnectorerrors
 - getreadconnectorschema
 - getreadconnectorstate
+- getreadconnectorstatistics
