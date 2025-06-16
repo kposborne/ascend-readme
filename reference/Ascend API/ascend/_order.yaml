@@ -88,3 +88,4 @@
 - getwriteconnector
 - deletewriteconnector
 - getwriteconnectorerrors
+- getwriteconnectorpartitions
