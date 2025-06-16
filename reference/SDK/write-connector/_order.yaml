@@ -1,3 +1,4 @@
 - create_write_connector
 - update_write_connector
 - update_write_connector_paused_state
+- delete_write_connector
