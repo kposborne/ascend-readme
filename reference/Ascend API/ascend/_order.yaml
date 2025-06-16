@@ -121,3 +121,4 @@
 - getdatafeedconnectorrecords
 - getdatafeedconnectorschema
 - getdatafeedconnectorstate
+- getdatafeedconnectorstatistics
