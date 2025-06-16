@@ -16,8 +16,8 @@ Returns: [ComponentGroupResponse](#ascendprotosapiapi_pb2componentgroupresponse)
 
 #### Parameters
 
-| Name            | Type                                                    | Description              | Required |
-| --------------- | ------------------------------------------------------- | ------------------------ | -------- |
-| data_service_id | string                                                  | Data service id.         | True     |
-| dataflow_id     | string                                                  | Dataflow id.             | True     |
-| body            | [ComponentGroup](#ascendprotosapiapi_pb2componentgroup) | Component group details. | True     |
+| Name              | Type                                                    | Description              | Required |
+| ----------------- | ------------------------------------------------------- | ------------------------ | -------- |
+| data\_service\_id | string                                                  | Data service id.         | True     |
+| dataflow\_id      | string                                                  | Dataflow id.             | True     |
+| body              | [ComponentGroup](#ascendprotosapiapi_pb2componentgroup) | Component group details. | True     |
