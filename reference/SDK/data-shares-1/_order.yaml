@@ -9,3 +9,4 @@
 - get_data_share_connector_schema
 - get_data_share_connectors_for_data_share
 - get_data_share_connector_state
+- get_data_share_connector_statistics
