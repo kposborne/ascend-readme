@@ -6,3 +6,4 @@
 - get_data_share_connector
 - get_data_share_connector_partitions
 - get_data_share_connector_records
+- get_data_share_connector_schema
