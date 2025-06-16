@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-<!-- 
+{/* 
 dataplane config
 
 right now we have to use multi-region - “US” based data sets only or it doesn’t work.  I created a single-region dataset and it kept throwing:
@@ -22,4 +22,4 @@ permissions needed
 - BigQuery Data Owner
 - BigQuery Job User
 - BigQuery Read Session User
-//-->
+//*/}
