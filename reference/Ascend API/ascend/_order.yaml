@@ -92,3 +92,4 @@
 - updatewriteconnectorpausedstate
 - resetwriteconnectorerrors
 - getwriteconnectorstate
+- getwriteconnectorstatistics
