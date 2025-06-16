@@ -122,3 +122,4 @@
 - getdatafeedconnectorschema
 - getdatafeedconnectorstate
 - getdatafeedconnectorstatistics
+- listtransforms
