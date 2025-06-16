@@ -12,32 +12,17 @@ metadata:
 next:
   description: ''
 ---
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://storage.googleapis.com/external-docs-assets/logos/snowflake.png",
-        null,
-        "Snowflake"
-      ],
-      "align": "left",
-      "sizing": "10% "
-    }
-  ]
-}
-[/block]
+<Image align="left" width="10% " src="https://storage.googleapis.com/external-docs-assets/logos/snowflake.png" />
 
+##
 
-## 
-
-## 
+##
 
 ## **Prerequisites**
 
-- Access credentials
-- Snowflake account
-- Warehouse and Database name
+* Access credentials
+* Snowflake account
+* Warehouse and Database name
 
 ## **Connection Properties**
 
@@ -66,11 +51,11 @@ The following table describes the fields available when creating a new Snowflake
 | Password        | Required | Snowflake password to connect with.                                                                         |
 
 > 📘 Warehouse, Database, and Role Name Overrides
-> 
+>
 > If you have multiple Warehouse, Database, and Role Names within Snowflake that share a single credential, you can either 
-> 
-> - Create a new Connection and reuse the Credential, or
-> - Use a single Connection and override the warehouse, database, and/or role name within each Read Connector and Write Connector.
+>
+> * Create a new Connection and reuse the Credential, or
+> * Use a single Connection and override the warehouse, database, and/or role name within each Read Connector and Write Connector.
 
 ## **Read Connector Properties**
 
@@ -89,59 +74,165 @@ The following table describes the fields available when creating a new Snowflake
 | Data Version                | Optional | A change to Data Version results in no longer using data previously ingested by this Connector, and a complete ingest of new data.                                                     |
 
 > 📘 Case-sensitivity with Incremental Ingest
-> 
+>
 > If you are using incremental ingest and your incremental column is case-sensitive, make sure that you have selected Keep Column Case option and that your Incremental Column exactly matches the column in your source table. 
-> 
-> [block:image]{"images":[{"image":["https://files.readme.io/d377e91-image.png",null,null],"align":"center","border":true}]}[/block]
+>
+> <Image align="center" className="border" border={true} src="https://files.readme.io/d377e91-image.png" />
 
 ## **Write Connector Properties**
 
 The following table describes the fields available when creating a new Snowflake Write Connector.  Create a new Write Connector using the information below and [these step-by-step instructions](https://developer.ascend.io/docs/create-write-connector).
 
-[block:parameters]
-{
-  "data": {
-    "h-0": "Field",
-    "h-1": "Required",
-    "h-2": "Description",
-    "0-0": "Name",
-    "0-1": "Required",
-    "0-2": "Provide a name for your connector. We recommend using lowercase with underscores in place of spaces.",
-    "1-0": "Description",
-    "1-1": "Optional",
-    "1-2": "Describes the connector. We recommend providing a description if you are ingesting information from the same source multiple times for different reasons.",
-    "2-0": "Upstream",
-    "2-1": "Required",
-    "2-2": "The name of the previous connector to pull data from.",
-    "3-0": "Override Warehouse Name",
-    "3-1": "Optional",
-    "3-2": "Controls which database role is used when making the connection to write a specific table.",
-    "4-0": "Override Database Name",
-    "4-1": "Optional",
-    "4-2": "Changes which database is used when writing that table.",
-    "5-0": "Override Optional Role Name",
-    "5-1": "Optional",
-    "5-2": "Controls which database role is used when making the connection to read a specific table.",
-    "6-0": "Table Name",
-    "6-1": "Required",
-    "6-2": "Name of the table to write to. The table name is case-sensitive. Enclose it in double quotes if the table name is not all upper case.",
-    "7-0": "Schema Name",
-    "7-1": "Optional",
-    "7-2": "The name of the Snowflake Schema.",
-    "8-0": "On Schema Mismatch",
-    "8-1": "Optional",
-    "8-2": "Select how you want Ascend to handle writing data if the schema indicated above does not match the schema of the table in Snowflake. Options are as follows:  \n  \n- Skip schema check  \n- Stop and display error  \n- Recreate table  \n- Alter table"
-  },
-  "cols": 3,
-  "rows": 9,
-  "align": [
-    null,
-    null,
-    null
-  ]
-}
-[/block]
+<Table>
+  <thead>
+    <tr>
+      <th>
+        Field
+      </th>
 
+      <th>
+        Required
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        Name
+      </td>
+
+      <td>
+        Required
+      </td>
+
+      <td>
+        Provide a name for your connector. We recommend using lowercase with underscores in place of spaces.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Description
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+        Describes the connector. We recommend providing a description if you are ingesting information from the same source multiple times for different reasons.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Upstream
+      </td>
+
+      <td>
+        Required
+      </td>
+
+      <td>
+        The name of the previous connector to pull data from.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Override Warehouse Name
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+        Controls which database role is used when making the connection to write a specific table.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Override Database Name
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+        Changes which database is used when writing that table.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Override Optional Role Name
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+        Controls which database role is used when making the connection to read a specific table.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Table Name
+      </td>
+
+      <td>
+        Required
+      </td>
+
+      <td>
+        Name of the table to write to. The table name is case-sensitive. Enclose it in double quotes if the table name is not all upper case.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Schema Name
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+        The name of the Snowflake Schema.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        On Schema Mismatch
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+        Select how you want Ascend to handle writing data if the schema indicated above does not match the schema of the table in Snowflake. Options are as follows:  
+
+        * Skip schema check  
+        * Stop and display error  
+        * Recreate table  
+        * Alter table
+      </td>
+    </tr>
+  </tbody>
+</Table>
 
 ### Schema Overrides
 
