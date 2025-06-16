@@ -4,3 +4,4 @@
 - delete_container_image
 - delete_site_connection
 - delete_site_credentials
+- delete_spark_cluster_pool
