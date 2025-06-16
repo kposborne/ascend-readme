@@ -130,3 +130,4 @@
 - gettransformpartitions
 - updatetransformpausedstate
 - gettransformqualitytestresults
+- gettransformrecords
