@@ -24,4 +24,4 @@ Returns: [PreviewConnectionResponse](#ascendprotosapiapi_pb2previewconnectionres
 | connection_id   | string                                                                |             | True     |
 | body            | [Connection.Asset.Record](#ascendprotosioio_pb2connectionassetrecord) |             | True     |
 
-[\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documentation)
+[Back to top](#) [Back to API list](#ascend-client-method-summary) [Back to Models](#models-documentation)
