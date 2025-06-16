@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 update site-level credentials
 
@@ -18,7 +18,7 @@ Returns: [CredentialsResponse](#ascendprotosapiapi_pb2credentialsresponse)
 
 #### Parameters
 
-| Name          | Type                                              | Description    | Required |
-| ------------- | ------------------------------------------------- | -------------- | -------- |
-| credential_id | string                                            | Credential id. | True     |
-| body          | [Credentials](#ascendprotosapiapi_pb2credentials) | Credentials.   | True     |
+| Name           | Type                                              | Description    | Required |
+| -------------- | ------------------------------------------------- | -------------- | -------- |
+| credential\_id | string                                            | Credential id. | True     |
+| body           | [Credentials](#ascendprotosapiapi_pb2credentials) | Credentials.   | True     |
