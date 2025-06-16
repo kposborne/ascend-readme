@@ -24,17 +24,17 @@ Data Planes in Ascend are foundational to the platform's architecture, serving a
 
 Data Planes are integral to executing Flows within Ascend. Each Flow is associated with a specific Data Plane, determining where the data for that Flow is stored and processed. This association ensures that data processing tasks are executed in the most suitable environment, considering factors like data locality, processing power, and storage capabilities.
 
-- **Data Locality**: Data Planes facilitate data processing close to where the data is stored, minimizing data movement and reducing latency.
-- **Customization**: Users can configure Data Planes based on the specific requirements of their data workflows, including setting up custom compute resources and storage configurations.
-- **Security and Compliance**: Data Planes adhere to the security and compliance standards of the underlying storage and compute platforms, ensuring that data is processed and stored securely.
+* **Data Locality**: Data Planes facilitate data processing close to where the data is stored, minimizing data movement and reducing latency.
+* **Customization**: Users can configure Data Planes based on the specific requirements of their data workflows, including setting up custom compute resources and storage configurations.
+* **Security and Compliance**: Data Planes adhere to the security and compliance standards of the underlying storage and compute platforms, ensuring that data is processed and stored securely.
 
 ## Designing with Data Planes in Mind
 
 When designing data engineering workflows in Ascend, considering the capabilities and configuration of Data Planes is crucial for achieving optimal performance and efficiency. 
 
-- **Selecting the Right Platform**: Choose a Data Plane that aligns with the project's data storage, processing requirements, and the preferred cloud ecosystem.
-- **Optimizing for Performance**: Leverage the configurability of Data Planes to optimize for processing speed and cost efficiency, considering factors like processing power and data storage patterns.
-- **Ensuring Data Security**: Configure Data Planes in compliance with organizational data security policies and regulatory standards, taking advantage of the inherent security features of the chosen platforms.
+* **Selecting the Right Platform**: Choose a Data Plane that aligns with the project's data storage, processing requirements, and the preferred cloud ecosystem.
+* **Optimizing for Performance**: Leverage the configurability of Data Planes to optimize for processing speed and cost efficiency, considering factors like processing power and data storage patterns.
+* **Ensuring Data Security**: Configure Data Planes in compliance with organizational data security policies and regulatory standards, taking advantage of the inherent security features of the chosen platforms.
 
 ## Conclusion
 
