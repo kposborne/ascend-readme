@@ -8,3 +8,4 @@
 - get_transform_state
 - get_transform_statistics
 - get_transform_warnings
+- list_transforms
