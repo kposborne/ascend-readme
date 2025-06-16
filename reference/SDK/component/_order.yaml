@@ -1,3 +1,4 @@
 - create_component_group
 - create_connection
 - create_container_image
+- delete_component_group
