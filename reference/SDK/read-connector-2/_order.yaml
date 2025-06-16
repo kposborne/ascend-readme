@@ -1,3 +1,4 @@
 - create_read_connector
 - delete_read_connector
 - get_read_connector
+- get_read_connector_errors
