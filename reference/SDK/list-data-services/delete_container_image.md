@@ -12,9 +12,9 @@ next:
 ---
 ## Method
 
-| Method                   | HTTP Request                                     |
-| :----------------------- | :----------------------------------------------- |
-| `delete_container_image` | **DELETE** /api/v1/envs/container_images/{label} |
+| Method                   | HTTP Request                                      |
+| :----------------------- | :------------------------------------------------ |
+| `delete_container_image` | **DELETE** /api/v1/envs/container_images/`{label}` |
 
 ### Parameters
 
