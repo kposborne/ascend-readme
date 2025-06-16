@@ -25,16 +25,16 @@ Flows are the backbone of data processing in Ascend, serving as the orchestrator
 
 A Flow in Ascend is defined by its YAML configuration, detailing the components involved and their interactions. This configuration outlines the data sources, the transformations to be applied, and the destinations for the processed data. It also specifies operational settings such as data planes, parameters for execution, and resources allocation.
 
-- **Data Plane Configuration**: Determines where the data resides and where most processing occurs, aligning with the chosen cloud storage and computation platforms.
-- **Component Specification**: Each Flow includes definitions for the sequence of operations on the data, linking Read Components, Transforms, and Write Components.
-- **Parameterization and Bootstrapping**: Flows allow for parameterization, making pipelines adaptable and reusable across different contexts. The bootstrap scripts facilitate custom setup actions before the flow runs.
+* **Data Plane Configuration**: Determines where the data resides and where most processing occurs, aligning with the chosen cloud storage and computation platforms.
+* **Component Specification**: Each Flow includes definitions for the sequence of operations on the data, linking Read Components, Transforms, and Write Components.
+* **Parameterization and Bootstrapping**: Flows allow for parameterization, making pipelines adaptable and reusable across different contexts. The bootstrap scripts facilitate custom setup actions before the flow runs.
 
 ## Best Practices for Designing Flows
 
-- **Modular Design**: Construct Flows with modularity in mind, allowing for easier updates, testing, and reuse of components.
-- **Efficiency Optimization**: Leverage Ascend's optimization features like incremental processing and partitioning to ensure Flows run efficiently at scale.
-- **Thorough Testing**: Integrate comprehensive testing within Flows to guarantee data quality and integrity throughout the pipeline.
-- **Monitoring and Maintenance**: Regularly monitor Flow performance and resource utilization, making adjustments as needed to maintain optimal pipeline operations.
+* **Modular Design**: Construct Flows with modularity in mind, allowing for easier updates, testing, and reuse of components.
+* **Efficiency Optimization**: Leverage Ascend's optimization features like incremental processing and partitioning to ensure Flows run efficiently at scale.
+* **Thorough Testing**: Integrate comprehensive testing within Flows to guarantee data quality and integrity throughout the pipeline.
+* **Monitoring and Maintenance**: Regularly monitor Flow performance and resource utilization, making adjustments as needed to maintain optimal pipeline operations.
 
 ## Conclusion
 
