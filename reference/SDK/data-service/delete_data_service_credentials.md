@@ -18,9 +18,9 @@ Returns: [DeleteCredentialsResponse](#ascendprotosapiapi_pb2deletecredentialsres
 
 #### Parameters
 
-| Name            | Type   | Description      | Required |
-| --------------- | ------ | ---------------- | -------- |
-| data_service_id | string | Data service id. | True     |
-| credential_id   | string | Credential id.   | True     |
+| Name              | Type   | Description      | Required |
+| ----------------- | ------ | ---------------- | -------- |
+| data\_service\_id | string | Data service id. | True     |
+| credential\_id    | string | Credential id.   | True     |
 
 [\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documentation)
