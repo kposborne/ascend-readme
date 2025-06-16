@@ -14,3 +14,4 @@
 - get_data_feed_records
 - get_data_feed_schema
 - get_data_feed_state
+- get_data_feed_statistics
