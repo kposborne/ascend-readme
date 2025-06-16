@@ -14,7 +14,7 @@ next:
 
 | method                   | HTTP Request                                                                                    |
 | :----------------------- | :---------------------------------------------------------------------------------------------- |
-| `update_write_connector` | PATCH /api/v1/organizations/{data_service_id}/projects/{dataflow_id}/sinks/{write_connector_id} |
+| `update_write_connector` | PATCH /api/v1/organizations/`{data_service_id}`/projects/`{dataflow_id}`/sinks/`{write_connector_id}` |
 
 ## Parameters
 
