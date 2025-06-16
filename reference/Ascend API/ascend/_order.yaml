@@ -102,3 +102,4 @@
 - getreadconnectorerrors
 - getreadconnectorpartitions
 - updatereadconnectorpausedstate
+- getreadconnectorqualitytestresults
