@@ -87,3 +87,4 @@
 - createwriteconnector
 - getwriteconnector
 - deletewriteconnector
+- getwriteconnectorerrors
