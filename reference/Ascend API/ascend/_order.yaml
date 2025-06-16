@@ -106,3 +106,4 @@
 - getreadconnectorrecords
 - refreshreadconnector
 - resetreadconnectorerrors
+- getreadconnectorschema
