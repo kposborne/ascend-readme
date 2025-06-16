@@ -13,3 +13,4 @@
 - refresh_read_connector
 - reset_read_connector_errors
 - update_read_connector
+- update_read_connector_paused_state
