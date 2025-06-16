@@ -133,3 +133,4 @@
 - gettransformrecords
 - resettransformerrors
 - gettransformschema
+- gettransformstate
