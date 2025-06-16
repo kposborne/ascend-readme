@@ -2,3 +2,4 @@
 - delete_transform
 - get_transform
 - get_transform_errors
+- get_transform_quality_test_results
