@@ -14,19 +14,19 @@ In this guide, you will learn how to create a secret vault using environment var
 
 ## Prerequisites
 
-- Visual Studio Code installed as your editor
-- A folder to store your projects
-- A virtual environment created
-- `Ascend core` installed (follow our Getting Started Guide for installation instructions)
+* Visual Studio Code installed as your editor
+* A folder to store your projects
+* A virtual environment created
+* `Ascend core` installed (follow our Getting Started Guide for installation instructions)
 
 ## Setting Up the Vault
 
 1. **Create a new vault file:**
-   - Open Visual Studio Code.
-   - Create a new file in your project folder and name it `environment.yaml`.
+   * Open Visual Studio Code.
+   * Create a new file in your project folder and name it `environment.yaml`.
 
 2. **Define the vault in the file:**
-   - Add the following content to `environment.yaml`:
+   * Add the following content to `environment.yaml`:
      ```yaml
      apiVersion: v1
      kind: Vault
@@ -35,18 +35,18 @@ In this guide, you will learn how to create a secret vault using environment var
      ```
 
 3. **Save the file:**
-   - Save the `environment.yaml` file.
+   * Save the `environment.yaml` file.
 
 ## Using Environment Variables
 
 1. **Set an environment variable:**
-   - In your local shell, set an environment variable that contains your secret:
+   * In your local shell, set an environment variable that contains your secret:
      ```sh
      export MY_SECRET=secret_password_123
      ```
 
 2. **Access the secret:**
-   - You can now access and use this secret in your application as needed.
+   * You can now access and use this secret in your application as needed.
 
 ## Summary
 
