@@ -12,3 +12,4 @@
 - list_data_services
 - update_data_service
 - update_data_service_credentials
+- update_data_service_data_plane_config
