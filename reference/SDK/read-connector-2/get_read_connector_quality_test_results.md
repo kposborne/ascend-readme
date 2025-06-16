@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 get read connector quality test results
 
@@ -18,11 +18,11 @@ Returns: [ComponentQualityTestResultsResponse](#ascendprotosapiapi_pb2componentq
 
 #### Parameters
 
-| Name            | Type   | Description      | Required |
-| --------------- | ------ | ---------------- | -------- |
-| data_service_id | string | Data service id. | True     |
-| dataflow_id     | string | Dataflow id.     | True     |
-| id              | string | Component id.    | True     |
-| component_type  | string | Component type.  | False    |
+| Name              | Type   | Description      | Required |
+| ----------------- | ------ | ---------------- | -------- |
+| data\_service\_id | string | Data service id. | True     |
+| dataflow\_id      | string | Dataflow id.     | True     |
+| id                | string | Component id.    | True     |
+| component\_type   | string | Component type.  | False    |
 
 [\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documentation)
