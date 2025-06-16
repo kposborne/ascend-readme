@@ -104,3 +104,4 @@
 - updatereadconnectorpausedstate
 - getreadconnectorqualitytestresults
 - getreadconnectorrecords
+- refreshreadconnector
