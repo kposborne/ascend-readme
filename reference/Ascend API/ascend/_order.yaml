@@ -32,3 +32,4 @@
 - createconnection
 - updateconnection
 - getconnection
+- deleteconnection
