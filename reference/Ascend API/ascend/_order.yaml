@@ -136,3 +136,4 @@
 - gettransformstate
 - gettransformstatistics
 - gettransformwarnings
+- updatetransform
