@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 get container image definition by label
 
