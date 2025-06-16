@@ -120,3 +120,4 @@
 - getdatafeedfordatafeedconnector
 - getdatafeedconnectorrecords
 - getdatafeedconnectorschema
+- getdatafeedconnectorstate
