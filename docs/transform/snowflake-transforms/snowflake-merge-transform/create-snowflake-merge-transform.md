@@ -14,8 +14,8 @@ In order to create a merge transform, you can either select Snowflake Merge from
 
 ## Step 1: Select and Configure Snowflake Merge Transform.
 
-- Under the **TRANSFORM** tab of the Tool Pane, select **Snowflake Merge**.
-- Provide a name and optional description.
+* Under the **TRANSFORM** tab of the Tool Pane, select **Snowflake Merge**.
+* Provide a name and optional description.
 
 ![](https://files.readme.io/b946132-snowflake_merge_1.png)
 
@@ -23,7 +23,7 @@ In order to create a merge transform, you can either select Snowflake Merge from
 
 To refer to components in the graph as part of your SQL statement, use the component ID as the table name in curly braces. For example: `SELECT * FROM {{my_ascend_component_id}}`. 
 
-- The below code is an example of a MERGE statement.
+* The below code is an example of a MERGE statement.
 
 ```sql Sample MERGE Statement
 MERGE INTO {{target}} as output USING {{Student_Data}} as source_table  
@@ -43,7 +43,7 @@ MERGE INTO {{target}} as output USING {{Student_Data}} as source_table
 
 ## Step 3: Configure your `Create Table` statement.
 
-Ascend will run the following "Create Table" expression to first create the output table that the 'MERGE' statement will then operate on. Reference the name of the output table with {{target}}, e.g. `CREATE TABLE {{target}} (amount number);`.
+Ascend will run the following "Create Table" expression to first create the output table that the 'MERGE' statement will then operate on. Reference the name of the output table with \{\{target}}, e.g. `CREATE TABLE {{target}} (amount number);`.
 
 ```sql Sample Create Table Statement
 create table if not exists {{target}} (
@@ -60,24 +60,10 @@ create table if not exists {{target}} (
 
 As with Read Connector Components, you can set [Data Quality checks ](https://developer.ascend.io/docs/data-quality)and configure custom Spark parameters.
 
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/76b93c1-snowflake_merge_optional.png",
-        null,
-        ""
-      ],
-      "align": "center",
-      "border": true
-    }
-  ]
-}
-[/block]
+<Image align="center" className="border" border={true} src="https://files.readme.io/76b93c1-snowflake_merge_optional.png" />
 
 ## Step 4: Launch your Transform.
 
-- Select **CREATE** at the top of the configuration pane.
+* Select **CREATE** at the top of the configuration pane.
 
 ![](https://files.readme.io/911150e-snowflake_merge_4.png)
