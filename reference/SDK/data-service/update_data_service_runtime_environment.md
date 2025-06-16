@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 update runtime environment of a data service
 
@@ -18,7 +18,7 @@ Returns: [DataServiceRuntimeEnvironmentResponse](#ascendprotosapiapi_pb2dataserv
 
 #### Parameters
 
-| Name            | Type                                                        | Description                                       | Required |
-| --------------- | ----------------------------------------------------------- | ------------------------------------------------- | -------- |
-| data_service_id | string                                                      | data service id.                                  | True     |
-| body            | [Environment](#ascendprotosfunctionfunction_pb2environment) | default runtime environment for the data service. | True     |
+| Name              | Type                                                        | Description                                       | Required |
+| ----------------- | ----------------------------------------------------------- | ------------------------------------------------- | -------- |
+| data\_service\_id | string                                                      | data service id.                                  | True     |
+| body              | [Environment](#ascendprotosfunctionfunction_pb2environment) | default runtime environment for the data service. | True     |
