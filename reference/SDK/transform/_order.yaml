@@ -7,3 +7,4 @@
 - get_transform_schema
 - get_transform_state
 - get_transform_statistics
+- get_transform_warnings
