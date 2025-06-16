@@ -69,3 +69,4 @@
 - getdatashareconnectorpartitions
 - updatedatashareconnectorpausedstate
 - getdatashareconnectorrecords
+- getdatashareconnectorschema
