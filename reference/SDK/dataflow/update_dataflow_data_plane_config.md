@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 update data plane configuration of a dataflow
 
@@ -18,8 +18,8 @@ Returns: [DataflowDataPlaneConfigResponse](#ascendprotosapiapi_pb2dataflowdatapl
 
 #### Parameters
 
-| Name            | Type                                                                      | Description                         | Required |
-| --------------- | ------------------------------------------------------------------------- | ----------------------------------- | -------- |
-| data_service_id | string                                                                    | data service id.                    | True     |
-| dataflow_id     | string                                                                    | dataflow id.                        | True     |
-| body            | [DataPlaneConfig](#ascendprotosenvironmentenvironment_pb2dataplaneconfig) | data plane config for the dataflow. | True     |
+| Name              | Type                                                                      | Description                         | Required |
+| ----------------- | ------------------------------------------------------------------------- | ----------------------------------- | -------- |
+| data\_service\_id | string                                                                    | data service id.                    | True     |
+| dataflow\_id      | string                                                                    | dataflow id.                        | True     |
+| body              | [DataPlaneConfig](#ascendprotosenvironmentenvironment_pb2dataplaneconfig) | data plane config for the dataflow. | True     |
