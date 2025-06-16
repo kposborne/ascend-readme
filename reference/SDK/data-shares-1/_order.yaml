@@ -12,3 +12,4 @@
 - get_data_share_connector_statistics
 - get_data_share_for_data_share_connector
 - get_data_share_partitions
+- get_data_share_records
