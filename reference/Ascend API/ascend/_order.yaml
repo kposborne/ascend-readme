@@ -123,3 +123,4 @@
 - getdatafeedconnectorstate
 - getdatafeedconnectorstatistics
 - listtransforms
+- createtransform
