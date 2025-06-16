@@ -15,3 +15,4 @@
 - getenvconfig
 - getsparkclusterpoolstatus
 - listsparkclusterpools
+- createsparkclusterpool
