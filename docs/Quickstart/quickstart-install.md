@@ -49,6 +49,7 @@ source .venv/bin/activate
 ```
 
 On Windows, run:
+
 ```shell Activate virtualenv on Windows
 .venv\Scripts\activate
 ```
@@ -87,7 +88,7 @@ mkdir %userprofile%\.ascend
 
 Then create the file `profile.yaml` in that subdirectory:
 
-```yaml %userprofile%\.ascend\profile.yaml
+```yaml %userprofile%.ascend\profile.yaml
 cli:
   log_level: INFO
   log_file_path: \%userprofile\%\.ascend\logs\ascend.log.json
@@ -97,7 +98,7 @@ cli:
 
 NOTE: to use the variable `%userprofile%` in this file, you must escape the "percent-sign" characters with slashes as in the example.
 
-<!--- TODO: There are also [advanced options](doc:user-profile-advanced) available for your user profile. //-->
+{/*- TODO: There are also [advanced options](doc:user-profile-advanced) available for your user profile. //*/}
 
 ## Install
 
@@ -114,9 +115,11 @@ pip install <name-or-module-url>
 ## Test
 
 After installation completes, run the `ascend` command to view the built-in CLI help:
+
 ```shell
 ascend
 ```
+
 This should print the CLI usage documentation.
 
 > 📘
