@@ -30,4 +30,4 @@ Returns: [ComponentRecordsResponse](#ascendprotosapiapi_pb2componentrecordsrespo
 | token           | string  |                                                  | False    |
 | format          | string  |                                                  | False    |
 
-[\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]]\(#models-documenta
+[\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documenta)
