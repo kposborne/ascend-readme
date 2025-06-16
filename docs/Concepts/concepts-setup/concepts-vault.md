@@ -18,30 +18,30 @@ In modern software development and operations, managing secrets—such as passwo
 
 Vaults play a pivotal role in safeguarding sensitive information from unauthorized access while ensuring that legitimate services can obtain the necessary data without exposing it to risks. The main advantages of using vaults include:
 
-- **Encryption**: Secrets stored in vaults are encrypted, making them unreadable to anyone without the proper decryption key.
-- **Access Control**: Vaults provide mechanisms to control who or what can access stored secrets, often through roles and policies.
-- **Audit Trails**: Many vault solutions offer auditing capabilities, allowing administrators to track access and changes to secrets, enhancing security posture and compliance.
-- **Secrets Rotation**: Some vaults can automatically rotate secrets, reducing the risk of secret compromise over time.
+* **Encryption**: Secrets stored in vaults are encrypted, making them unreadable to anyone without the proper decryption key.
+* **Access Control**: Vaults provide mechanisms to control who or what can access stored secrets, often through roles and policies.
+* **Audit Trails**: Many vault solutions offer auditing capabilities, allowing administrators to track access and changes to secrets, enhancing security posture and compliance.
+* **Secrets Rotation**: Some vaults can automatically rotate secrets, reducing the risk of secret compromise over time.
 
 ## Supported Vault Implementations
 
 Ascend [integrates with several external vaults](./reference-vaults), catering to different environments and requirements:
 
-- **Local File**: A simple solution for reading secrets from a local YAML file. This is suitable for small-scale applications or development environments where simplicity is key.
-- **Environment Variables**: Leveraging environment variables for storing secrets, which can be a straightforward method in certain deployment scenarios, especially in containerized environments.
-- **Credstash**: A secure option for AWS environments, using DynamoDB for storing secrets, emphasizing encryption and access control.
-- **AWS Secrets Manager**: Offers a managed solution in AWS with features like automatic rotation and tight integration with other AWS services.
-- **Azure Key Vault**: A comprehensive solution for applications deployed in Azure, focusing on managing secrets, keys, and certificates.
-- **Google Cloud Secret Manager**: Designed for Google Cloud Platform (GCP) users, providing a secure and scalable way to store secrets.
+* **Local File**: A simple solution for reading secrets from a local YAML file. This is suitable for small-scale applications or development environments where simplicity is key.
+* **Environment Variables**: Leveraging environment variables for storing secrets, which can be a straightforward method in certain deployment scenarios, especially in containerized environments.
+* **Credstash**: A secure option for AWS environments, using DynamoDB for storing secrets, emphasizing encryption and access control.
+* **AWS Secrets Manager**: Offers a managed solution in AWS with features like automatic rotation and tight integration with other AWS services.
+* **Azure Key Vault**: A comprehensive solution for applications deployed in Azure, focusing on managing secrets, keys, and certificates.
+* **Google Cloud Secret Manager**: Designed for Google Cloud Platform (GCP) users, providing a secure and scalable way to store secrets.
 
 ## Choosing the Right Vault
 
 Selecting the appropriate vault depends on several factors:
 
-- **Environment**: Where your applications or services are hosted (on-premises, cloud, hybrid) significantly influences the choice of vault.
-- **Integration**: How well the vault integrates with your existing infrastructure and services.
-- **Security Requirements**: The level of security and compliance standards your organization needs to adhere to.
-- **Operational Complexity**: Consider the operational overhead of managing the vault solution, including setup, maintenance, and secret rotation.
+* **Environment**: Where your applications or services are hosted (on-premises, cloud, hybrid) significantly influences the choice of vault.
+* **Integration**: How well the vault integrates with your existing infrastructure and services.
+* **Security Requirements**: The level of security and compliance standards your organization needs to adhere to.
+* **Operational Complexity**: Consider the operational overhead of managing the vault solution, including setup, maintenance, and secret rotation.
 
 ## Conclusion
 
