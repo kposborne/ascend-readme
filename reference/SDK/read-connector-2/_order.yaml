@@ -10,3 +10,4 @@
 - get_read_connector_statistics
 - get_read_connector_warnings
 - list_read_connectors
+- refresh_read_connector
