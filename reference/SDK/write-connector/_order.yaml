@@ -8,3 +8,4 @@
 - get_write_connector_state
 - get_write_connector_statistics
 - get_write_connector_warnings
+- list_write_connectors
