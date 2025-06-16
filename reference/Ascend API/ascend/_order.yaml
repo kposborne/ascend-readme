@@ -84,3 +84,4 @@
 - getdatasharestate
 - getdatasharestatistics
 - listwriteconnectors
+- createwriteconnector
