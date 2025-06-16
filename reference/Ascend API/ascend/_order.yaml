@@ -83,3 +83,4 @@
 - getdatashareschema
 - getdatasharestate
 - getdatasharestatistics
+- listwriteconnectors
