@@ -1,3 +1,4 @@
 - create_site_connection
 - create_site_credentials
 - create_spark_cluster_pool
+- delete_container_image
