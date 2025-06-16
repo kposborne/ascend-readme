@@ -126,3 +126,4 @@
 - createtransform
 - gettransform
 - deletetransform
+- gettransformerrors
