@@ -19,3 +19,4 @@
 - getsparkclusterpool
 - deletesparkclusterpool
 - updatesparkclusterpool
+- getlogs
