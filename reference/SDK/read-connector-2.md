@@ -11,14 +11,19 @@ next:
   description: ''
 ---
 A Read Connector brings data into the Ascend platform. It has responsibilities including listing partitions, reading data, and managing the refresh schedule for checking for new data.
-[block:code]
-{
-  "codes": [
-    {
-      "code": "from ascend.client import Client\nfrom ascend.model import ReadConnector\n\nclient = Client('trial.ascend.io')\nrc = client.get_component(\n  'Getting_Started_with_Ascend',\n  'Tutorial',\n  'Green_Cab')\nrc = ReadConnector(\n  'Getting_Started_with_Ascend',\n  'Tutorial',\n  'Green_Cab',\n  session=client.get_session())",
-      "language": "python"
-    }
-  ],
-  "sidebar": true
-}
-[/block]
+
+```python
+from ascend.client import Client
+from ascend.model import ReadConnector
+
+client = Client('trial.ascend.io')
+rc = client.get_component(
+  'Getting_Started_with_Ascend',
+  'Tutorial',
+  'Green_Cab')
+rc = ReadConnector(
+  'Getting_Started_with_Ascend',
+  'Tutorial',
+  'Green_Cab',
+  session=client.get_session())
+```
