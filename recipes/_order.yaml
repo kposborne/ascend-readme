@@ -2,3 +2,4 @@
 - read-ascend-data-to-a-spark-dataframe
 - query-ascend-data-from-python-via-jdbc
 - query-ascend-data-from-python-via-odbc
+- python-whole-file-ingestion
