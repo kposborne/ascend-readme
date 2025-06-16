@@ -58,3 +58,4 @@
 - getdatafeedpartitions
 - getdatafeedrecords
 - getdatafeedschema
+- getdatafeedstate
