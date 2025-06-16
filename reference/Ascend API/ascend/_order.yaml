@@ -95,3 +95,4 @@
 - getwriteconnectorstatistics
 - getwriteconnectorwarnings
 - updatewriteconnector
+- listreadconnectors
