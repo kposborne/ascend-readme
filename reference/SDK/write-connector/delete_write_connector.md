@@ -14,7 +14,7 @@ next:
 
 | Method                   | HTTP Request                                                                         |
 | :----------------------- | :----------------------------------------------------------------------------------- |
-| `delete_write_connector` | **DELETE** /api/v1/organizations/{data_service_id}/projects/{dataflow_id}/sinks/{id} |
+| `delete_write_connector` | **DELETE** /api/v1/organizations/`{data_service_id}`/projects/`{dataflow_id}`/sinks/`{id}` |
 
 ## Parameters
 
