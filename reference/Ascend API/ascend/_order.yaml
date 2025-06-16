@@ -93,3 +93,4 @@
 - resetwriteconnectorerrors
 - getwriteconnectorstate
 - getwriteconnectorstatistics
+- getwriteconnectorwarnings
