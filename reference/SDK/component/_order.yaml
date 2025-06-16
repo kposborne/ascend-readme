@@ -6,3 +6,4 @@
 - get_component_group
 - get_logs
 - list_component_groups
+- update_component_group
