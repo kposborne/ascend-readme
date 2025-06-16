@@ -16,3 +16,4 @@
 - get_data_feed_state
 - get_data_feed_statistics
 - get_data_feed_subscribers
+- list_data_feed_connectors
