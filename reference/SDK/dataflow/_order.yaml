@@ -4,3 +4,4 @@
 - get_dataflow_data_plane_config
 - list_dataflow_components
 - list_dataflows
+- reset_dataflow_errors
