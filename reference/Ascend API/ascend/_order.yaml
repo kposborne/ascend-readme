@@ -110,3 +110,4 @@
 - getreadconnectorstate
 - getreadconnectorstatistics
 - getreadconnectorwarnings
+- updatereadconnector
