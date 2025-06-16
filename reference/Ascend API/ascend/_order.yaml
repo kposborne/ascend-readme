@@ -2,3 +2,4 @@
 - createsiteconnection
 - getsiteconnection
 - deletesiteconnection
+- updatesiteconnection
