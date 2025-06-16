@@ -2,3 +2,4 @@
 - get_connection
 - get_connection_type
 - list_connections
+- list_connection_types
