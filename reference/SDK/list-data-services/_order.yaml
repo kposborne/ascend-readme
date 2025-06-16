@@ -8,3 +8,4 @@
 - get_ascend_version
 - get_container_image
 - get_env_config
+- get_site_connection
