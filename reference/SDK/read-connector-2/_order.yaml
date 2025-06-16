@@ -7,3 +7,4 @@
 - get_read_connector_records
 - get_read_connector_schema
 - get_read_connector_state
+- get_read_connector_statistics
