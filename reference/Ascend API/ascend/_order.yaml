@@ -11,3 +11,4 @@
 - createcontainerimage
 - getcontainerimage
 - deletecontainerimage
+- updatecontainerimage
