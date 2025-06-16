@@ -12,9 +12,9 @@ next:
 ---
 ## Method
 
-| method                                | HTTP Request                                                                                |
-| :------------------------------------ | :------------------------------------------------------------------------------------------ |
-| `update_write_connector_paused_state` | POST /api/v1/organizations/{data_service_id}/projects/{dataflow_id}/sinks/{id}/paused-state |
+| method                                | HTTP Request                                                                                       |
+| :------------------------------------ | :------------------------------------------------------------------------------------------------- |
+| `update_write_connector_paused_state` | POST /api/v1/organizations/`{data_service_id}`/projects/`{dataflow_id}`/sinks/`{id}`/paused-state |
 
 ## Parameters
 
