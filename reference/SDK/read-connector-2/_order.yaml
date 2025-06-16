@@ -4,3 +4,4 @@
 - get_read_connector_errors
 - get_read_connector_partitions
 - get_read_connector_quality_test_results
+- get_read_connector_records
