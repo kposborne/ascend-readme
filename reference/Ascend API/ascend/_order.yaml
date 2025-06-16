@@ -46,3 +46,4 @@
 - getdataflowdataplaneconfig
 - updatedataflowdataplaneconfig
 - listcomponentgroups
+- createcomponentgroup
