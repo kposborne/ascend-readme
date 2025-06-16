@@ -86,3 +86,4 @@
 - listwriteconnectors
 - createwriteconnector
 - getwriteconnector
+- deletewriteconnector
