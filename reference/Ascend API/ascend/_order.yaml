@@ -38,3 +38,4 @@
 - getdataservicedataplaneconfig
 - updatedataservicedataplaneconfig
 - listdataflows
+- createdataflow
