@@ -6,3 +6,4 @@
 - get_transform_records
 - get_transform_schema
 - get_transform_state
+- get_transform_statistics
