@@ -57,3 +57,4 @@
 - deletedatafeed
 - getdatafeedpartitions
 - getdatafeedrecords
+- getdatafeedschema
