@@ -109,3 +109,4 @@
 - getreadconnectorschema
 - getreadconnectorstate
 - getreadconnectorstatistics
+- getreadconnectorwarnings
