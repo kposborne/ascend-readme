@@ -14,7 +14,7 @@ next:
 
 | Method                      | HTTP Request                                       |
 | :-------------------------- | :------------------------------------------------- |
-| `delete_spark_cluster_pool` | **DELETE** /api/v1/envs/spark_cluster_pools/{uuid} |
+| `delete_spark_cluster_pool` | **DELETE** /api/v1/envs/spark_cluster_pools/`{uuid}` |
 
 ## Parameters
 
