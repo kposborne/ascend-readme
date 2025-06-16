@@ -74,3 +74,4 @@
 - getdatashareconnectorstate
 - getdatashareconnectorstatistics
 - listdatashares
+- createdatashare
