@@ -103,3 +103,4 @@
 - getreadconnectorpartitions
 - updatereadconnectorpausedstate
 - getreadconnectorqualitytestresults
+- getreadconnectorrecords
