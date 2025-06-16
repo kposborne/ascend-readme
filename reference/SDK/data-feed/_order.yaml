@@ -12,3 +12,4 @@
 - get_data_feed_for_data_feed_connector
 - get_data_feed_partitions
 - get_data_feed_records
+- get_data_feed_schema
