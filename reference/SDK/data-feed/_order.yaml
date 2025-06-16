@@ -2,3 +2,4 @@
 - create_data_feed_connector
 - delete_data_feed
 - delete_data_feed_connector
+- get_data_feed
