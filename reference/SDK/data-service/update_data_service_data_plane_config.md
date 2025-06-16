@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 update data plane configuration of a data service
 
@@ -18,7 +18,7 @@ Returns: [DataServiceDataPlaneConfigResponse](#ascendprotosapiapi_pb2dataservice
 
 #### Parameters
 
-| Name            | Type                                                                      | Description                             | Required |
-| --------------- | ------------------------------------------------------------------------- | --------------------------------------- | -------- |
-| data_service_id | string                                                                    | data service id.                        | True     |
-| body            | [DataPlaneConfig](#ascendprotosenvironmentenvironment_pb2dataplaneconfig) | data plane config for the data service. | True     |
+| Name              | Type                                                                      | Description                             | Required |
+| ----------------- | ------------------------------------------------------------------------- | --------------------------------------- | -------- |
+| data\_service\_id | string                                                                    | data service id.                        | True     |
+| body              | [DataPlaneConfig](#ascendprotosenvironmentenvironment_pb2dataplaneconfig) | data plane config for the data service. | True     |
