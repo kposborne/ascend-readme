@@ -9,3 +9,4 @@
 - get_read_connector_state
 - get_read_connector_statistics
 - get_read_connector_warnings
+- list_read_connectors
