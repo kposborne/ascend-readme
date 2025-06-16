@@ -13,3 +13,4 @@
 - update_data_service
 - update_data_service_credentials
 - update_data_service_data_plane_config
+- update_data_service_runtime_environment
