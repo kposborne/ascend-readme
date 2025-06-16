@@ -24,17 +24,16 @@ Connections in Ascend define the crucial links between the platform's data pipel
 
 Connections are integral to the functioning of Ascend's data processing workflows. They are used not only for ingesting data from various sources into the platform but also play a crucial role in configuring the Data Planes where data processing occurs.
 
-- **Ingestion and Output**: By defining the parameters for accessing external data sources and destinations, Connections ensure that data can be efficiently ingested into Ascend for processing and subsequently delivered to the desired external systems.
-- **Data Plane Configuration**: Connections influence how Data Planes are set up, particularly in scenarios where data needs to be processed close to its storage location to optimize performance and reduce latency. This aspect of Connections is critical in designing efficient data workflows that leverage cloud-based storage and compute resources.
+* **Ingestion and Output**: By defining the parameters for accessing external data sources and destinations, Connections ensure that data can be efficiently ingested into Ascend for processing and subsequently delivered to the desired external systems.
+* **Data Plane Configuration**: Connections influence how Data Planes are set up, particularly in scenarios where data needs to be processed close to its storage location to optimize performance and reduce latency. This aspect of Connections is critical in designing efficient data workflows that leverage cloud-based storage and compute resources.
 
 ## Types of Connections
 
 When designing the architecture of data pipelines in Ascend, understanding the multifaceted role of Connections is key. They are not just conduits for data movement but also influence the configuration and optimization of Data Planes.
 
-- **Selecting the Right Connection**: The choice of Connection impacts the efficiency of data ingestion and output, as well as the overall performance of the data processing workflows. It's essential to select Connections that align with the technical requirements and the cloud ecosystem of the project.
-- **Optimizing Data Processing**: By effectively configuring Connections, users can influence Data Plane settings, ensuring that data is processed in the most suitable environment. This includes considerations for data locality, processing requirements, and cost optimization.
-- **Securing Data Access**: Connections are configured with security parameters that govern access to external data sources and destinations, ensuring compliance with data security standards and practices.
-
+* **Selecting the Right Connection**: The choice of Connection impacts the efficiency of data ingestion and output, as well as the overall performance of the data processing workflows. It's essential to select Connections that align with the technical requirements and the cloud ecosystem of the project.
+* **Optimizing Data Processing**: By effectively configuring Connections, users can influence Data Plane settings, ensuring that data is processed in the most suitable environment. This includes considerations for data locality, processing requirements, and cost optimization.
+* **Securing Data Access**: Connections are configured with security parameters that govern access to external data sources and destinations, ensuring compliance with data security standards and practices.
 
 ## Conclusion
 
