@@ -12,3 +12,4 @@
 - list_read_connectors
 - refresh_read_connector
 - reset_read_connector_errors
+- update_read_connector
