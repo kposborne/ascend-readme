@@ -112,3 +112,4 @@
 - getreadconnectorwarnings
 - updatereadconnector
 - listdatafeedconnectors
+- createdatafeedconnector
