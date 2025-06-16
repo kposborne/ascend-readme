@@ -17,3 +17,4 @@
 - get_data_share_state
 - get_data_share_statistics
 - list_data_share_connectors
+- list_data_shares
