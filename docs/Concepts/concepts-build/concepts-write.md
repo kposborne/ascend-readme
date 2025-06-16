@@ -30,9 +30,9 @@ Configuring Write Components involves specifying the destination for the data, t
 
 ## Best Practices for Using Write Components
 
-- **Monitoring and Error Handling**: Implement robust monitoring and error handling mechanisms to ensure that any issues with data export are quickly identified and resolved.
-- **Security Measures**: Securely configure connections used by Write Components, particularly when exporting sensitive or regulated data, to prevent unauthorized access.
-- **Efficiency in Data Export**: Consider the size and frequency of data exports to balance efficiency and performance, especially when dealing with large volumes of data or complex transformations.
+* **Monitoring and Error Handling**: Implement robust monitoring and error handling mechanisms to ensure that any issues with data export are quickly identified and resolved.
+* **Security Measures**: Securely configure connections used by Write Components, particularly when exporting sensitive or regulated data, to prevent unauthorized access.
+* **Efficiency in Data Export**: Consider the size and frequency of data exports to balance efficiency and performance, especially when dealing with large volumes of data or complex transformations.
 
 ## Conclusion
 
