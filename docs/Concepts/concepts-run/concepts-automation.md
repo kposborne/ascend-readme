@@ -22,13 +22,13 @@ Automations in Ascend are primarily used to initiate Flow Runs and perform other
 
 ### Event-Driven Triggers
 
-- **Flow Completion**: Automations can be triggered by the completion of a Flow, allowing seamless transitions between different stages of data processing.
-- **Schedules**: Time-based triggers enable Automations to run at specified intervals, ensuring timely execution of tasks.
+* **Flow Completion**: Automations can be triggered by the completion of a Flow, allowing seamless transitions between different stages of data processing.
+* **Schedules**: Time-based triggers enable Automations to run at specified intervals, ensuring timely execution of tasks.
 
 ### Logic and Customization
 
-- **Conditional Logic**: Implement simple "if this, then that" logic, or more intricate conditions to control the automation behavior.
-- **Custom Automations**: Ascend supports fully customized Automations, providing flexibility for specific use cases.
+* **Conditional Logic**: Implement simple "if this, then that" logic, or more intricate conditions to control the automation behavior.
+* **Custom Automations**: Ascend supports fully customized Automations, providing flexibility for specific use cases.
 
 ### Out-of-the-Box Options
 
@@ -42,5 +42,5 @@ The primary advantage of Automations is their ability to streamline the data lif
 
 ### UI and CLI
 
-- **User Interface (UI)**: Automations can be managed and configured through Ascend's intuitive user interface, making them accessible to users who prefer graphical interaction.
-- **Command Line Interface (CLI)**: For users who favor scripting or require more control, Automations can also be handled via CLI, offering a more granular approach to management and configuration.
+* **User Interface (UI)**: Automations can be managed and configured through Ascend's intuitive user interface, making them accessible to users who prefer graphical interaction.
+* **Command Line Interface (CLI)**: For users who favor scripting or require more control, Automations can also be handled via CLI, offering a more granular approach to management and configuration.
