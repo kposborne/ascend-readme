@@ -9,3 +9,4 @@
 - flatten-json-with-pyspark
 - aggregate-with-pyspark
 - sentiment-analysis
+- use-ascend-sdk-to-count-data-services
