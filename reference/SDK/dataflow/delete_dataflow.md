@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 delete dataflow
 
@@ -18,9 +18,9 @@ Returns: [DeleteResponse](#ascendprotosapiapi_pb2deleteresponse)
 
 #### Parameters
 
-| Name            | Type   | Description      | Required |
-| --------------- | ------ | ---------------- | -------- |
-| data_service_id | string | Data service id. | True     |
-| dataflow_id     | string | Dataflow id.     | True     |
+| Name              | Type   | Description      | Required |
+| ----------------- | ------ | ---------------- | -------- |
+| data\_service\_id | string | Data service id. | True     |
+| dataflow\_id      | string | Dataflow id.     | True     |
 
 [\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documentation)
