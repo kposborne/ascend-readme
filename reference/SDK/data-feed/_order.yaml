@@ -10,3 +10,4 @@
 - get_data_feed_connector_state
 - get_data_feed_connector_statistics
 - get_data_feed_for_data_feed_connector
+- get_data_feed_partitions
