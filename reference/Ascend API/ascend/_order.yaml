@@ -80,3 +80,4 @@
 - deletedatashare
 - getdatasharepartitions
 - getdatasharerecords
+- getdatashareschema
