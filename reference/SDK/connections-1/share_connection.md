@@ -24,4 +24,4 @@ Returns: [ShareConnectionResponse](#ascendprotosapiapi_pb2shareconnectionrespons
 | connection_id          | string |             | True     |
 | target_data_service_id | string |             | True     |
 
-[\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documentation)
+[Back to top](#) [Back to API list](#ascend-client-method-summary) [Back to Models](#models-documentation)
