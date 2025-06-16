@@ -17,6 +17,7 @@ next:
 Take a look at the files in your `my_first_project` subdirectory.
 
 You should see a directory tree that resembles:
+
 ```
 - ascend-out/
 - connections/
@@ -28,13 +29,14 @@ You should see a directory tree that resembles:
 - ascend_project.yaml - project config file
 ```
 
-## Create your Flow 
+## Create your Flow
 
 Create a subdirectory in the `flows` directory called `my_first_flow`.
 
 Create a flow file `my_first_flow.yaml` in this new directory.
 
 Add these contents to the `my_first_flow.yaml` file:
+
 ```yaml my_first_project/flows/my_first_flow/my_first_flow.yaml
 flow:
   name: My First Flow
@@ -56,7 +58,8 @@ For more details on what a Data Plane is and how it works, check out [this docum
 ## Create an AWS S3 Connection
 
 Create an `s3.yaml` file in the `connections` subdirectory (inside `my_first_flow`) following these instructions. 
-<!--- TODO: add later //--->
+
+{/*- TODO: add later //-*/}
 
 We've already pre-loaded some sample data into a public AWS S3 bucket that you can use for this tutorial.
 
@@ -92,6 +95,7 @@ Date,Weather,Precipitation
 ```
 
 Add these contents to the file `weather.yaml`, which now looks like:
+
 ```yaml my_first_project/flows/my_first_flow/components/weather.yaml
 read:
   connection: s3
@@ -108,7 +112,7 @@ Since we are on the Snowflake Data Plane, we will create a simple Snowflake SQL 
 
 In the `components` directory, create a file `rainy_weather.sql.jinja`.  This will contain the configuration for our first SQL transform.
 
-Note the file has an _underscore_ in the filename - this is required because the filename is used in the table name created in the Data Plane.  Therefore, the naming convention must be compatible with the underlying Data Plane table naming requirements/limitations.
+Note the file has an *underscore* in the filename - this is required because the filename is used in the table name created in the Data Plane.  Therefore, the naming convention must be compatible with the underlying Data Plane table naming requirements/limitations.
 
 Add these contents to the file `rainy_weather.sql.jinja`:
 
@@ -174,7 +178,8 @@ ascend run flow my_first_project my_first_flow --deployment local
 ```
 
 > 📘
-> If you are not in the `examples` directory and incur a ``` Provided path ... is not a project directory``` error, then edit `my_first_project` with the appropriate path or navigate to `examples/`. For example, if you are sitting at the `ascend-core` directory level, you can edit to it to `examples/my_first_project`.
+>
+> If you are not in the `examples` directory and incur a ` Provided path ... is not a project directory` error, then edit `my_first_project` with the appropriate path or navigate to `examples/`. For example, if you are sitting at the `ascend-core` directory level, you can edit to it to `examples/my_first_project`.
 
 If all goes according to plan, you should see log messages print to the screen.  These messages show you exactly what was done during your flow execution.  Later, you will learn about how you can tap into many of these platform `events` to perform even more advanced orchestration.
 
