@@ -101,3 +101,4 @@
 - deletereadconnector
 - getreadconnectorerrors
 - getreadconnectorpartitions
+- updatereadconnectorpausedstate
