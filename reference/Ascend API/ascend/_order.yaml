@@ -16,3 +16,4 @@
 - getsparkclusterpoolstatus
 - listsparkclusterpools
 - createsparkclusterpool
+- getsparkclusterpool
