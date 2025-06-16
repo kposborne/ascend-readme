@@ -3,3 +3,4 @@
 - create_container_image
 - delete_component_group
 - download_logs
+- get_component_group
