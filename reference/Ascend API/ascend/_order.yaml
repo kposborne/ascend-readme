@@ -8,3 +8,4 @@
 - deletesitecredentials
 - updatesitecredentials
 - listcontainerimages
+- createcontainerimage
