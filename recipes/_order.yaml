@@ -3,3 +3,4 @@
 - query-ascend-data-from-python-via-jdbc
 - query-ascend-data-from-python-via-odbc
 - python-whole-file-ingestion
+- ingest-shapefile-aws
