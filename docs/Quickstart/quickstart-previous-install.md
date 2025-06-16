@@ -21,6 +21,7 @@ Some shells, like bash/zsh/fish, maintain a shell cache of commands which may ca
 ```shell Clearing shell command cache on bash/zsh/fish
 hash -r
 ```
+
 ...then try to run the `ascend` command again.
 
 If you no longer need the previously installed `ascend` tools, we recommend that you uninstall them to avoid this issue.
