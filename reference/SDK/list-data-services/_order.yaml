@@ -9,3 +9,4 @@
 - get_container_image
 - get_env_config
 - get_site_connection
+- get_spark_cluster_pool
