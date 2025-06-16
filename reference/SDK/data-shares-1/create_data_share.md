@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### create_data_share
+### create\_data\_share
 
 create data share in dataflow
 
@@ -18,10 +18,10 @@ Returns: [DataShareResponse](#ascendprotosapiapi_pb2datashareresponse)
 
 #### Parameters
 
-| Name            | Type                                          | Description         | Required |
-| --------------- | --------------------------------------------- | ------------------- | -------- |
-| data_service_id | string                                        | Data service id.    | True     |
-| dataflow_id     | string                                        | Dataflow id.        | True     |
-| body            | [DataShare](#ascendprotosapiapi_pb2datashare) | Data share details. | True     |
+| Name              | Type                                          | Description         | Required |
+| ----------------- | --------------------------------------------- | ------------------- | -------- |
+| data\_service\_id | string                                        | Data service id.    | True     |
+| dataflow\_id      | string                                        | Dataflow id.        | True     |
+| body              | [DataShare](#ascendprotosapiapi_pb2datashare) | Data share details. | True     |
 
 [\[Back to top\]](#) [\[Back to API list\]](#ascend-client-method-summary) [\[Back to Models\]](#models-documentation)
