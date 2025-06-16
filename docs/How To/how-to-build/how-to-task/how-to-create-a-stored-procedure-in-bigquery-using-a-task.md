@@ -15,8 +15,9 @@ In this guide, we will learn how to use Ascend to create a stored procedure in B
 ## Prerequisites
 
 Before beginning, ensure you have the following:
-- A BigQuery connection set up.
-- A deployment pointing to the BigQuery connection as its data plane.
+
+* A BigQuery connection set up.
+* A deployment pointing to the BigQuery connection as its data plane.
 
 ## Step 1: Create Your File
 
