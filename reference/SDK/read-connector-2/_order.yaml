@@ -2,3 +2,4 @@
 - delete_read_connector
 - get_read_connector
 - get_read_connector_errors
+- get_read_connector_partitions
