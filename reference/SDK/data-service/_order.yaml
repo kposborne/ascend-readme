@@ -2,3 +2,4 @@
 - create_data_service_credentials
 - delete_data_service
 - delete_data_service_credentials
+- get_data_service
