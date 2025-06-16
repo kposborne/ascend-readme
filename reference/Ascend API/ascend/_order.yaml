@@ -128,3 +128,4 @@
 - deletetransform
 - gettransformerrors
 - gettransformpartitions
+- updatetransformpausedstate
