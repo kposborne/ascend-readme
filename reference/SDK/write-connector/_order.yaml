@@ -4,3 +4,4 @@
 - delete_write_connector
 - get_write_connector
 - get_write_connector_errors
+- get_write_connector_partitions
