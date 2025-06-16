@@ -12,9 +12,9 @@ next:
 ---
 ## Method
 
-| Method                    | HTTP Request                                         |
-| :------------------------ | :--------------------------------------------------- |
-| `delete_site_credentials` | **DELETE** /api/v1/credentials/vault/{credential_id} |
+| Method                    | HTTP Request                                                 |
+| :------------------------ | :----------------------------------------------------------- |
+| `delete_site_credentials` | **DELETE** /api/v1/credentials/vault/`{credential_id}`       |
 
 ## Parameters
 
