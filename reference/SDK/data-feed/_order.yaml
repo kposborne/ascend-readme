@@ -7,3 +7,4 @@
 - get_data_feed_connector_partitions
 - get_data_feed_connector_records
 - get_data_feed_connector_schema
+- get_data_feed_connector_state
