@@ -10,7 +10,7 @@ metadata:
 next:
   description: ''
 ---
-### 
+###
 
 get spark cluster pool by uuid
 
