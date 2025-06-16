@@ -14,7 +14,7 @@ next:
 
 | Method                | HTTP Request                                                                      |
 | :-------------------- | :-------------------------------------------------------------------------------- |
-| `get_write_connector` | **GET** /api/v1/organizations/{data_service_id}/projects/{dataflow_id}/sinks/{id} |
+| `get_write_connector` | **GET** /api/v1/organizations/`{data_service_id}`/projects/`{dataflow_id}`/sinks/`{id}` |
 
 ## Parameters
 
