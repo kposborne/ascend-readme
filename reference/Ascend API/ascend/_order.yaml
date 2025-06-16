@@ -70,3 +70,4 @@
 - updatedatashareconnectorpausedstate
 - getdatashareconnectorrecords
 - getdatashareconnectorschema
+- getdatasharefordatashareconnector
