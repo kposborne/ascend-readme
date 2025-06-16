@@ -79,8 +79,8 @@ The SDK Python API comes in 2 flavors -
 
 The use-cases for 1.) and 2.) are different, and complementary to each other.
 
-- The low-level API is useful for iterating on a Dataflow, and accessing detailed information about components such as schema, records, partitions, lineage, etc. Resources in this API are defined as [protobuf objects](python-sdk-client-ref#models-documentation), and the CRUD operations are available as [instance methods](python-sdk-client-ref#ascend-client-method-summary) on the SDK Client.
-- The high-level API is useful when you want to export and commit your Dataflow or DataService to source-control, or have it be part of a CICD pipeline. Resources in this API are defined as [Dataflow resource definition](sdk-definition-files#module-definitions) objects. [Utility classes](sdk-definition-files#module-applier) such as `DataflowApplier` or `DataServiceApplier` are used to apply/sync these definitions with your account. Under the hood, the high-level API is implemented on top of the low-level API.
+* The low-level API is useful for iterating on a Dataflow, and accessing detailed information about components such as schema, records, partitions, lineage, etc. Resources in this API are defined as [protobuf objects](python-sdk-client-ref#models-documentation), and the CRUD operations are available as [instance methods](python-sdk-client-ref#ascend-client-method-summary) on the SDK Client.
+* The high-level API is useful when you want to export and commit your Dataflow or DataService to source-control, or have it be part of a CICD pipeline. Resources in this API are defined as [Dataflow resource definition](sdk-definition-files#module-definitions) objects. [Utility classes](sdk-definition-files#module-applier) such as `DataflowApplier` or `DataServiceApplier` are used to apply/sync these definitions with your account. Under the hood, the high-level API is implemented on top of the low-level API.
 
 ## Getting started with Protobuf classes
 
@@ -149,6 +149,6 @@ len(t.inputs) # returns 3
 
 For more information on working with lists, please see the Protobuf Python reference on [repeated fields](https://developers.google.com/protocol-buffers/docs/reference/python-generated#repeated-fields) and [repeated message fields](https://developers.google.com/protocol-buffers/docs/reference/python-generated#repeated-message-fields).
 
-> 📘 
-> 
+> 📘
+>
 > Review the detailed [SDK Client Reference](doc:python-sdk-client-ref) for complete client API documentation of the low-level imperative API. Or the Dataflow
