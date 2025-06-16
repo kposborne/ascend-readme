@@ -119,3 +119,4 @@
 - getdatafeedconnectorpartitions
 - getdatafeedfordatafeedconnector
 - getdatafeedconnectorrecords
+- getdatafeedconnectorschema
