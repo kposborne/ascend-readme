@@ -14,3 +14,4 @@
 - get_data_share_partitions
 - get_data_share_records
 - get_data_share_schema
+- get_data_share_state
