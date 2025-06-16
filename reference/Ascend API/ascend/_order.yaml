@@ -105,3 +105,4 @@
 - getreadconnectorqualitytestresults
 - getreadconnectorrecords
 - refreshreadconnector
+- resetreadconnectorerrors
