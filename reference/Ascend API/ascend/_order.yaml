@@ -13,3 +13,4 @@
 - deletecontainerimage
 - updatecontainerimage
 - getenvconfig
+- getsparkclusterpoolstatus
